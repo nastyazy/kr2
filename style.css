@@ -1,0 +1,143 @@
+/* =========================================
+   ОБЩИЕ СТИЛИ И ФОН
+   ========================================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Красивый легкий градиент на фоне всей страницы */
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+/* Делаем главную карточку (контейнер) более объемной */
+.card.shadow-sm {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+    background-color: #ffffff;
+}
+
+/* =========================================
+   ШАПКА И МЕНЮ
+   ========================================= */
+header.card-header {
+    border-bottom: 3px solid #0d6efd; /* Синяя полоска под шапкой */
+    border-radius: 12px 12px 0 0 !important;
+}
+
+header h5 {
+    font-weight: 700;
+    color: #333;
+    letter-spacing: 1px;
+}
+
+/* Темное меню с эффектами */
+nav.bg-dark {
+    background: linear-gradient(90deg, #1a1a2e 0%, #16213e 100%) !important;
+    border-radius: 0;
+}
+
+/* Вкладки в меню */
+.nav-tabs .nav-link {
+    transition: all 0.3s ease;
+    border: none;
+    border-radius: 6px 6px 0 0;
+    margin-right: 5px;
+}
+
+.nav-tabs .nav-link:not(.active) {
+    color: #a0aabf !important;
+}
+
+.nav-tabs .nav-link:not(.active):hover {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Активная вкладка */
+.nav-tabs .nav-link.active {
+    background-color: #ffffff !important;
+    color: #0d6efd !important; /* Синий текст на белом фоне */
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================================
+   КАРТОЧКИ УСЛУГ (test_img.html)
+   ========================================= */
+.card-img-top {
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.03); /* Картинка чуть увеличивается при наведении */
+}
+
+.card-text.fw-bold {
+    color: #1a1a2e;
+    font-size: 1.1em;
+}
+
+/* =========================================
+   ФОРМЫ (form.html)
+   ========================================= */
+input[type=text], 
+input[type=number], 
+input[type=email], 
+input[type=tel],
+input[type=password],
+textarea, 
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ced4da;
+    border-radius: 8px; /* Более круглые поля */
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+}
+
+/* Подсветка поля при клике на него */
+input:focus, textarea:focus, select:focus {
+    outline: none;
+    border-color: #0d6efd;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+}
+
+/* Кнопки */
+input[type=submit], 
+button, 
+.btn-primary {
+    background: linear-gradient(45deg, #0d6efd, #0a58ca) !important;
+    color: white !important;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+}
+
+input[type=submit]:hover, 
+button:hover, 
+.btn-primary:hover {
+    transform: translateY(-2px); /* Кнопка чуть подпрыгивает */
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.4);
+}
+
+/* =========================================
+   ДОПОЛНИТЕЛЬНЫЕ ЭЛЕМЕНТЫ
+   ========================================= */
+.list-group-item {
+    border-left: 4px solid #0d6efd; /* Синяя полоска слева у списков */
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.alert-info {
+    border-radius: 10px;
+    border-left: 5px solid #0dcaf0;
+    background-color: #e0f7fa;
+    color: #006064;
+}

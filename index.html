@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <!-- Адаптивность -->
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Информационная страница — Клиника БЭМ</title>
+    
+    <!-- Подключаем Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <!-- Подключаем ваш внешний CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-4">
+        <!-- ШАПКА САЙТА -->
+        <header class="card card-header bg-white mb-0 border-bottom-0">
+    <div class="card-body">
+        <h5 class="mb-0">Клиника биоэлектрического массажа</h5>
+    </div>
+</header>
+<div class="card shadow-sm">
+   <nav class="card-body py-2 bg-dark rounded-top">
+    <ul class="nav nav-tabs border-0">
+        <!-- Активная вкладка О нас -->
+        <li class="nav-item"><a class="nav-link active bg-white text-dark fw-bold" aria-current="page" href="./index.html">О нас</a></li>
+        <li class="nav-item"><a class="nav-link text-primary" href="./form.html">Форма</a></li>
+        <li class="nav-item"><a class="nav-link text-primary" href="test_img.html">Услуги</a></li>
+        <li class="nav-item"><a class="nav-link text-primary" href="./about.html">Я и моя образовательная программа</a></li>
+    </ul>
+</nav>
+            <!-- УНИКАЛЬНОЕ СОДЕРЖИМОЕ СТРАНИЦЫ (взято из второго файла) -->
+            <main class="card-body">
+                
+                <h2 class="text-center mb-4">Информационная страница</h2>
+
+                <!-- Навигация по главам (сверху) -->
+                <div class="mb-4 text-center">
+                    <a href="#recipe" class="btn btn-outline-primary btn-sm me-2 mb-2">Подготовка к сеансу</a>
+                    <a href="#year" class="btn btn-outline-primary btn-sm me-2 mb-2">Зоны воздействия</a>
+                    <a href="#text" class="btn btn-outline-primary btn-sm me-2 mb-2">Описание метода</a>
+                    <a href="#down" class="btn btn-outline-secondary btn-sm mb-2">Перейти вниз ↓</a>
+                </div>
+
+                <!-- Глава 1 -->
+                <a id="recipe"></a>
+                <h3 class="mt-4 border-bottom pb-2">Подготовка к сеансу биоэлектрического массажа</h3>
+                
+                <ol  class="mb-4">
+                    <li>Аппарат БЭМ, 1 шт.</li>
+                    <li>Электроды, <sub>2</sub> шт., AquaLife&copy;, <br> проводящий гель</li>
+                    <li>Салфетки, 1 упаковка 2 упаковки</li>
+                    <li>Масло массажное, 3 ст.л.</li>
+                    <li>Кушетка, 1 шт.</li>
+                    <li>Полотенце, по необходимости</li>
+                    <li><u>Вода для питья, <br> после сеанса</u></li>
+                </ol>
+
+                <div class="alert alert-info">
+                    <i>Примечания</i><br>
+                    Кожу необходимо очистить <br>
+                    Электроды зафиксировать ровно <br>
+                    Во время сеанса не двигаться
+                </div>
+
+                <!-- Навигация после главы 1 -->
+                <div class="mb-5 mt-3">
+                    <a href="#top" class="card-link text-decoration-none">↑ Перейти вверх</a>
+                    <a href="#year" class="card-link text-decoration-none">Зоны воздействия</a>
+                    <a href="#down" class="card-link text-decoration-none">↓ Перейти вниз</a>
+                </div>
+
+                <!-- Глава 2 -->
+                <a id="year"></a>
+                <h3 class="mt-4 border-bottom pb-2">Зоны воздействия</h3>
+                
+                <ul class="list-group mb-4">
+                    <li class="list-group-item">
+                        <strong>Спина</strong>
+                        <ol class="mb-0 mt-2">
+                            <li>Шейный отдел</li>
+                            <li>Грудной отдел</li>
+                            <li>Поясничный отдел</li>
+                        </ol>
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Шейно-воротниковая зона</strong>
+                        <ol class="mb-0 mt-2">
+                            <li>Затылок</li>
+                            <li>Шея</li>
+                            <li>Плечи</li>
+                        </ol>
+                    </li>
+                    <!-- Синий цвет через класс Bootstrap -->
+                    <li class="list-group-item text-primary">
+                        <strong>Конечности</strong>
+                        <ol class="mb-0 mt-2">
+                            <li>Руки</li>
+                            <li>Ноги</li>
+                            <li>Стопы</li>
+                        </ol>
+                    </li>
+                    <li class="list-group-item">
+                        <strong>Область живота</strong>
+                        <ol class="mb-0 mt-2">
+                            <li>Верхняя часть</li>
+                            <li>Средняя часть</li>
+                            <li>Нижняя часть</li>
+                        </ol>
+                    </li>
+                </ul>
+
+                <!-- Навигация после главы 2 -->
+                <div class="mb-5">
+                    <a href="#top" class="card-link text-decoration-none">↑ Перейти вверх</a>
+                    <a href="#down" class="card-link text-decoration-none">↓ Перейти вниз</a>
+                </div>
+
+                <!-- Глава 3 -->
+                <a id="text"></a>
+                <h3 class="mt-4 border-bottom pb-2">Описание метода</h3>
+                
+                <p class="lh-lg mb-4">
+                    Биоэлектрический массаж (БЭМ) — метод воздействия импульсным током на биологически активные точки и зоны.<br>
+                    Процедура проводится с помощью аппарата и электродов.<br>
+                    Сеанс длится около 20 минут.<br>
+                    Курс состоит из 10 процедур.<br>
+                    Во время сеанса возможны лёгкие покалывания.<br>
+                    Метод применяется при остеохондрозе.<br>
+                    Также при мышечных спазмах.<br>
+                    Помогает при нарушении кровообращения.<br>
+                    Используется для реабилитации после травм.<br>
+                    Противопоказан при кардиостимуляторе.<br>
+                    Противопоказан при беременности.<br>
+                    Противопоказан при онкологии.<br>
+                    Перед началом курса обязательна консультация врача.<br>
+                    Все процедуры проводятся в медицинском центре.<br>
+                    Электроды закрепляются на теле.<br>
+                    Интенсивность тока регулирует специалист.<br>
+                    По окончании сеанса кожа очищается салфеткой.<br>
+                    Курс можно повторять при необходимости.<br>
+                    Результат заметен после нескольких сеансов.
+                </p>
+
+                <!-- Навигация после главы 3 -->
+                <div class="mb-5">
+                    <a href="#top" class="card-link text-decoration-none">↑ Перейти вверх</a>
+                    <a href="#recipe" class="card-link text-decoration-none">Подготовка к сеансу</a>
+                    <a href="#year" class="card-link text-decoration-none">Зоны воздействия</a>
+                    <a href="#text" class="card-link text-decoration-none">Описание метода</a>
+                </div>
+
+                <a id="down"></a>
+                <div class="text-center mt-5 mb-3">
+                    <a href="#top" class="btn btn-primary">Наверх ↑</a>
+                </div>
+            </main>
+
+            <!-- ПОДВАЛ САЙТА -->
+            <footer class="card-footer text-center bg-white py-3">
+                <p class="mb-0 text-muted">© 2024 Клиника БЭМ</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS (для работы вкладок и меню) -->
+    <script crossorigin="anonymous"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
