@@ -1,0 +1,38 @@
+{
+  "program": {
+    "title": "Медиакоммуникации",
+    "description": "Программа «Медиакоммуникации» готовит медиаспециалистов нового поколения.",
+    "details": "Студенты учатся запускать и масштабировать медиапроекты.",
+    "programUrl": "https://spb.hse.ru/ba/mediacom/"
+  },
+  "people": [
+    {
+      "role": "Студент программы",
+      "name": "Зыонг Анастасия Ламовна",
+      "note": "Студентка 2 курса",
+      "email": "alzyong@edu.hse.ru",
+      "photo": "image/men.jpg",
+      "alt": "Фото студента",
+      "kr1Url": "https://nastyazy.github.io/zashita/table.html",
+      "kr2Url": "https://nastyazy.github.io/zashita/table.html"
+    },
+    {
+      "role": "Руководитель программы",
+      "name": "Подледнов Денис Дмитриевич",
+      "note": "Академический руководитель",
+      "email": "dpodlednov@hse.ru",
+      "photo": "image/teacher1.jpg",
+      "alt": "Фото руководителя",
+      "siteUrl": "https://www.hse.ru/org/persons/306946018/"
+    },
+    {
+      "role": "Менеджер программы",
+      "name": "Новоселов Алексей Владимирович",
+      "note": "Менеджер образовательной программы",
+      "email": "avnovoselov@hse.ru",
+      "photo": "image/teacher2.jpg",
+      "alt": "Фото менеджера",
+      "siteUrl": "https://www.hse.ru/org/persons/1045960590"
+    }
+  ]
+}

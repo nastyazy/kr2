@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Массаж спины",
+    "description": "Шейный, грудной, поясничный отдел",
+    "price": "2500",
+    "image": "image/apparat.jpg"
+  },
+  {
+    "title": "Шейно-воротниковая зона",
+    "description": "Затылок, шея, плечи",
+    "price": "2000",
+    "image": "image/procedura.jpg"
+  },
+  {
+    "title": "Конечности",
+    "description": "Руки, ноги, стопы",
+    "price": "1500",
+    "image": "image/nogi.jpg"
+  },
+  {
+    "title": "Комплексный курс",
+    "description": "Полный курс реабилитации из 10 сеансов",
+    "price": "10000",
+    "image": "image/apparatbig.jpg"
+  },
+  {
+    "title": "Общий массаж",
+    "description": "Комплексное воздействие на всё тело",
+    "price": "3000",
+    "image": "image/massage.jpg"
+  },
+  {
+    "title": "Импульсная терапия",
+    "description": "Воздействие током на биологически активные точки",
+    "price": "1800",
+    "image": "image/tok.png"
+  }
+]
